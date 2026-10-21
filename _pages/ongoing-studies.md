@@ -31,15 +31,4 @@ Click [HERE](https://nus.syd1.qualtrics.com/jfe/form/SV_b3FgabU9SlDsPEq) to sign
 
 <hr />
 
-## Ambient Intelligent Monitoring Systems for Health in Hospitals: User Perceptions and Their Amenability (Healthcare Professionals)
-
-We are looking for:
-
-- Patient-fronting healthcare professionals (medical officers, nurses, and allied health professionals) ≥21 years old
-
-<img class="image-base" src="/images/ongoing-studies/AmIH3_Hosp-Poster_v2.jpg" style="max-width: 520px;" />
-
-Click [HERE](https://nus.syd1.qualtrics.com/jfe/form/SV_4OW0IwoWSEgNUI6) to participate!
-
-<hr />
 
