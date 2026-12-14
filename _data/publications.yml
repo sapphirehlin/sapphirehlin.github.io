@@ -1,15 +1,36 @@
 ---
+- title: 'Revisiting the association between sit-to-stand performance and muscle mass in middle-aged and older adults: Role of body weight'
+  category: journals
+  venue:  Archives of Gerontology and Geriatrics
+  citation: "Pua, Y. H., Clark, R. A., Tay, L., <strong>Lin, S.</strong>, Thumboo, J., Tay, E. L., Mah, S. M., Wang, M. X., Chew, S. J. Y., Leong, T. H. L., Lim, J. J., Kwok, G. K. H., & Ng, Y. S. (2027). Revisiting the association between sit-to-stand performance and muscle mass in middle-aged and older adults: Role of body weight. <i>Archives of Gerontology and Geriatrics, 153,</i> 106461. https://doi.org/10.1016/j.archger.2026.106461"
+  link: https://doi.org/10.1016/j.archger.2026.106461
+  collection: publications
+
+  - title: 'Predicting life space in aging adults using the corrected Lawton Instrumental Activities of Daily Living'
+  category: journals
+  venue: OTJR: Occupational Therapy Journal of Research
+  citation: "Chew, M. S. L., <strong>Lin, S.</strong>, Choo, S., Tay, L., & Ng, Y. S. (2026). Predicting life space in aging adults using the corrected Lawton Instrumental Activities of Daily Living. <i>OTJR: Occupational Therapy Journal of Research</i>, 15394492261503233"
+  link: https://doi.org/10.1177/15394492261503233
+  collection: publications
+
+  - title: 'Rethinking mobility: Life space outperforms physical activity as a correlate of health outcomes among older adults in Singapore'
+  category: journals
+  venue: Preventive Medicine Reports
+  citation: "<strong>Lin, S.</strong>, Xin, X., & Ng, Y. S. (2026). Rethinking mobility: Life space outperforms physical activity as a correlate of health outcomes among older adults in Singapore. <i>Preventive Medicine Reports, 71,</i> 103656. https://doi.org/10.1016/j.pmedr.2026.103656"
+  link: https://doi.org/10.1016/j.pmedr.2026.103656
+  collection: publications
+
 - title: 'Anticipating the impact of artificial intelligence on diet and exercise applications: A foresight study applying the futures wheel'
   category: journals
   venue: Journal of Medical Internet Research
-  citation: "Tadeo, X., Seres, G., <strong>Lin, S.</strong>, Sapanel, Y., Chew, J., & Ho, D. (2026). Anticipating the impact of artificial intelligence on diet and exercise applications: A foresight study applying the futures wheel. <i>Journal of Medical Internet Research.</i>, https://doi.org/10.2196/96285"
+  citation: "Tadeo, X., Seres, G., <strong>Lin, S.</strong>, Sapanel, Y., Chew, J., & Ho, D. (2026). Anticipating the impact of AI on diet and exercise apps: Foresight study applying the futures wheel. <i>Journal of Medical Internet Research, 28</i>, e96285–e96285. https://doi.org/10.2196/96285"
   link: https://doi.org/10.2196/96285
   collection: publications
   
 - title: 'Single-task, dual-task, and community gait speeds of older adults in Singapore: Their associations with frailty, cognition, and age-friendly cities'
   category: journals
   venue: Innovation in Aging
-  citation: "<strong>Lin, S.</strong>, Leung, N. Y. T., Choo, S., Zhao, F., Pua, Y. H., & Ng, Y. S. (2026). Single-task, dual-task, and community gait speeds of older adults in Singapore: Their associations with frailty, cognition, and age-friendly cities. <i>Innovation in Aging</i>, igag019. https://doi.org/10.1093/geroni/igag019"
+  citation: "<strong>Lin, S.</strong>, Leung, N. Y. T., Choo, S., Zhao, F., Pua, Y. H., & Ng, Y. S. (2026). Single-task, dual-task, and community gait speeds of older adults in Singapore: Their associations with frailty, cognition, and age-friendly cities. <i>Innovation in Aging, 10(5)</i>, igag019. https://doi.org/10.1093/geroni/igag019"
   link: https://doi.org/10.1093/geroni/igag019
   collection: publications
 
@@ -42,6 +63,13 @@
   link: https://doi.org/10.1016/j.jamda.2025.106027
   collection: publications
 
+- title: 'Navigating “I” and “We”: Coupled identity and spousal influence in the physical activity of older adults'
+  category: journals
+  venue: Journal of Population Ageing
+  citation: "<strong>Lin, S.</strong>, Ling, R., & Rosenthal, S. (2026). Navigating “I” and “We”: Coupled identity and spousal influence in the physical activity of older adults. <i>Journal of Population Ageing, 19(2)(/i>, 213–235. https://doi.org/10.1007/s12062-025-09497-6"
+  link: https://doi.org/10.1007/s12062-025-09497-6
+  collection: publications
+
 - title: 'Elderly Activity Life-Space Envelopes (EASE): Development and feasibility of a comprehensive, integrated protocol for life-space mobility research in population health'
   category: journals
   venue: JMIR Research Protocols
@@ -62,15 +90,6 @@
   venue: Journal of Medical Internet Research
   citation: "Sapanel, Y., Cloutier, L. M., Morton, A., <strong>Lin, S.</strong>, Seres, G., & Ho, D. (2025). Understanding economic decision-making in digital therapeutics development: Qualitative approach. <i>Journal of Medical Internet Research, 27</i>, e79746. https://doi.org/10.2196/79746"
   link: https://doi.org/10.2196/79746
-  collection: publications
-
-- title: 'Navigating “I” and “We”: Coupled identity and spousal influence in the physical activity of older adults'
-  category: journals
-  venue: Journal of Population Ageing
-  citation: "<strong>Lin, S.</strong>, Ling, R., & Rosenthal, S. (2025). Navigating “I” and “We”: Coupled identity and spousal influence in the physical activity of older adults. Journal of Population Ageing. https://doi.org/10.1007/s12062-025-09497-6"
-  link: https://doi.org/10.1007/s12062-025-09497-6
-  freeeprintslink: https://links.springernature.com/f/a/e7tfmroT_O0VD-1QVVfVmg~~/AABE5hA~/jcBgWxYojHCXSC9eGViewzyPDq7DnNyEP_q1WmgcMxznmNyMIkNID-psa3Si7I6IdxjrlN8qrDEeayvpN6DhkaF7rcBFjaLR90S2UFJakftWIqHidlFulLXDH2IbrWo7kg3JApGXqxh8NBJqmcoxl9qeBlriNs3DUwc-LtRHZWjFI8-2cGb732tEWNzXexDM6mQO2x0DXw8a8ZKTjKpPSl2Y8aF7hq4pktnxFEDPH7yhQLP2SLxg7b6TdWCLusZ9pRAxB4oX7qokpkt6Bmwm2THXpMJXxA1tWjvM60pv4eIn9YV5YFxdANURLzG9WrorRzXhtJlkc5lDGQnLGLkZL-p7Umz75cvLNr2EwX7sUdQ~
-  viewonlylink: https://rdcu.be/eAXBT
   collection: publications
 
 - title: 'Life-space restriction following disruptive life events: Evidence from the COVID-19 pandemic'
@@ -171,10 +190,16 @@
   link: https://doi.org/10.1002/9781118955567.wbieoc203
   collection: publications
 
+- title: 'Artificial intelligence-assisted personalised dose titration for hypertension: Safety and feasibility results of the CURATE.AI pilot randomised controlled trial'
+  category: conferences
+  venue: European Heart Journal, 47(Supplement_1), ehag785.3053
+  citation: 'Tan, J., Pua, Y. H., <strong>Lin, S.</strong>, & Ng, Y. S. (2025, November). <i>Artificial intelligence-assisted personalised dose titration for hypertension: Safety and feasibility results of the CURATE.AI pilot randomised controlled trial.</i> European Heart Journal, 47(Supplement_1), ehag785.3053. https://doi.org/10.1093/eurheartj/ehag785.3053'
+  collection: publications
+
 - title: 'Laboratory vs daily-life gait speed: Which better predicts frailty, sarcopenia, and life-space mobility in older adults'
   category: conferences
   venue: Singapore Allied Health Conference, Singapore, Singapore
-  citation: 'Tan, J., Pua, Y. H., <strong>Lin, S.</strong>, & Ng, Y. S. (2025, November). <i>Laboratory vs daily-life gait speed: Which better predicts frailty, sarcopenia, and life-space mobility in older adults.</i> Poster presented at Singapore Allied Health Conference, Singapore, Singapore.'
+  citation: 'Wang, L., Tadeo, X., Yeung, W., Su, C. X., Foo, N., Chong, L. M., <strong>Lin, S.</strong>, Rajan, S., Blasiak, A., Anh, T. L. T., Tan, S. B., Chan, M. Y., & Ho, D. (2026). <i>Laboratory vs daily-life gait speed: Which better predicts frailty, sarcopenia, and life-space mobility in older adults.</i> Poster presented at Singapore Allied Health Conference, Singapore, Singapore.'
   collection: publications
 
 - title: Association between lower extremity functioning and life-space mobility in stroke survivors in Singapore
